@@ -1,0 +1,147 @@
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Form</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      
+    }
+
+    body{
+      background:linear-gradient(to right,#4facfe,#00f2fe);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+    }
+
+    .container{
+      background:white;
+      width:100%;
+      max-width:450px;
+      padding:25px;
+      border-radius:15px;
+      
+    }
+
+    .logo{
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      display:block;
+      
+      object-fit:cover;
+      border:3px solid #0b1571;
+    }
+
+    h1{
+      text-align:center;
+      color:#0b1571;
+      margin-bottom:20px;
+    }
+
+    .input-box{
+      margin-bottom:15px;
+    }
+
+    label{
+      display:block;
+      margin-bottom:5px;
+      font-weight:bold;
+      color:#333;
+    }
+
+    input,
+    select,
+    textarea{
+      width:100%;
+      padding:10px;
+      border:1px solid #ccc;
+      border-radius:8px;
+      outline:none;
+      font-size:15px;
+    }
+
+    textarea{
+      resize:none;
+    }
+
+    button{
+      width:100%;
+      padding:12px;
+      background:#0b1571;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#1426b8;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    
+    <img src="logo.png" class="logo">
+
+    <h1>Admission Form</h1>
+
+    <form>
+
+      <div class="input-box">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name">
+      </div>
+
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+      </div>
+
+      <div class="input-box">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your number">
+      </div>
+
+      <div class="input-box">
+        <label>Date of Birth</label>
+        <input type="date">
+      </div>
+
+      <div class="input-box">
+        <label>Course</label>
+        <select>
+          <option>BCA</option>
+          <option>BBA</option>
+          <option>B.Sc</option>
+          <option>B.Com</option>
+        </select>
+      </div>
+
+      <div class="input-box">
+        <label>Address</label>
+        <textarea rows="4" placeholder="Enter your address"></textarea>
+      </div>
+
+      <button type="submit">Apply Now</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
